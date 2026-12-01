@@ -141,6 +141,27 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 
 ---
 
+## 7. Videojuego de Plataformas 2D (Unity / C#)
+* **Mi rol** Programación completa en C#, diseño de niveles, físicas 2D, sistema de habilidades, IA básica de enemigos, transiciones e interfaz en Unity. *(Créditos — los sprites del personaje, escenarios y enemigos corresponden a assets gráficos utilizados para el desarrollo del nivel).*
+* **De qué trata** Videojuego de plataformas en 2D ambientado en niveles de playa y cielo donde el jugador recolecta monedas azules, esquiva monedas rojas de penalización y evade enemigos patrulleros utilizando una habilidad de ralentización del tiempo para superar saltos y obstáculos hasta alcanzar la moneda dorada de meta.
+* **Decisiones de diseño** Incorporé una mecánica de cámara lenta (`LeftShift`) que reduce la velocidad del entorno manteniendo la movilidad del personaje para dar control táctico en secciones difíciles; además, diseñé las monedas rojas como penalización de puntaje (-5 puntos o *Game Over* si no alcanza el saldo) para que recolectar monedas normales tenga un valor estratégico y no sea solo decorativo.
+* **Matemáticas y físicas aplicadas** Manipulación de escala de tiempo (`Time.timeScale` y `Time.fixedDeltaTime`) con compensación inversa de velocidad (`1 / Time.timeScale`), detección de suelo mediante círculos de colisión (`Physics2D.OverlapCircle`), cálculo de distancias euclidianas (`Vector2.Distance`) para la IA de persecución y límites territoriales, e interpolación lineal (`Mathf.Lerp`) para transiciones suaves entre escenas.
+* **Qué aprendí** A estructurar un juego multinivel completo en Unity conectando controladores de escenas, memoria de reintento (`ultimoNivelJugado`), menús de pausa con el nuevo *Input System*, corrutinas de transición y comportamientos de enemigos con *respawn*.
+* **Qué mejoraría** Añadir más niveles con mecánicas de plataformas móviles, integrar un medidor o límite de energía para la habilidad de cámara lenta y pulir el feedback visual al recibir penalizaciones.
+* **Proyecto completo y código fuente (Unity 6 / C#)**
+  * [Descargar paquete del proyecto (.unitypackage)](ProyectoProgramacion.unitypackage) *(Incluye los scripts `Player.cs`, `EnemigoPersigue.cs`, `ControladorEscenas.cs`, `Transicion.cs`, `MenuPausa.cs`, `CameraFollow.cs`, `MonedaNivel.cs`, escenas y prefabs).*
+
+### Capturas de gameplay (*Plataformas 2D*)
+
+| Pantalla 1 | Pantalla 2 | Pantalla 3 |
+| :---: | :---: | :---: |
+| <img src="JuegoDePlataformas%20%281%29.png" width="220"> | <img src="JuegoDePlataformas%20%282%29.png" width="220"> | <img src="JuegoDePlataformas%20%283%29.png" width="220"> |
+
+| Pantalla 4 | Pantalla 5 | Pantalla 6 |
+| :---: | :---: | :---: |
+| <img src="JuegoDePlataformas%20%284%29.png" width="220"> | <img src="JuegoDePlataformas%20%285%29.png" width="220"> | <img src="JuegoDePlataformas%20%286%29.png" width="220"> |
+---
+
 ### Anexo
 * [Ver mapa y planeación inicial del portafolio (PDF)](Mapa_Portafolio_GerardoArreola.pdf)
 *
