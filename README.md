@@ -42,7 +42,10 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 | :---: | :---: | :---: |
 | <img src="Catcher-Game%20%284%29.png" width="220"> | <img src="Catcher-Game%20%285%29.png" width="220"> | <img src="Catcher-Game%20%286%29.png" width="220"> |
 
-* **Video de gameplay:** [Ver video de Catcher Pato (MP4)](Catcher.mp4)
+* **Video de gameplay:**
+  
+https://github.com/KabiYang/Portafolio-GameDev-GerardoArreola/blob/main/Catcher.mp4
+
 
 ---
 
