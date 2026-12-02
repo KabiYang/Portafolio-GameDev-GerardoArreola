@@ -42,9 +42,7 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 | :---: | :---: | :---: |
 | <img src="Catcher-Game%20%284%29.png" width="220"> | <img src="Catcher-Game%20%285%29.png" width="220"> | <img src="Catcher-Game%20%286%29.png" width="220"> |
 
-* **Video de gameplay:**
-  
-https://github.com/KabiYang/Portafolio-GameDev-GerardoArreola/blob/main/Catcher.mp4
+* **Video de gameplay:** [Ver / descargar video de Catcher Pato (MP4)](Catcher.mp4)
 
 
 ---
@@ -70,6 +68,8 @@ https://github.com/KabiYang/Portafolio-GameDev-GerardoArreola/blob/main/Catcher.
 | Pantalla 5 | Pantalla 6 | Pantalla 7 |
 | :---: | :---: | :---: |
 | <img src="Clicker-Game%20%285%29.png" width="180"> | <img src="Clicker-Game%20%286%29.png" width="180"> | <img src="Clicker-Game%20%287%29.png" width="180"> |
+
+* **Video de gameplay:** [Ver / descargar video de Clicker (MP4)](Clicker.mp4)
 
 ---
 
@@ -130,6 +130,9 @@ https://github.com/KabiYang/Portafolio-GameDev-GerardoArreola/blob/main/Catcher.
   * [DiceCheckZoneScript.cs](DiceCheckZoneScript.cs)
   * [DiceNumberTextScript.cs](DiceNumberTextScript.cs)
 
+* **Video de demostración:** [Ver / descargar video del Dado 3D (MP4)](Dado.mp4)
+
+
 ---
 
 ## 6. Sistemas de Lógica y Programación Orientada a Objetos en C# (Visual Studio)
@@ -168,6 +171,7 @@ https://github.com/KabiYang/Portafolio-GameDev-GerardoArreola/blob/main/Catcher.
 | :---: | :---: | :---: |
 | <img src="JuegoDePlataformas%20%284%29.png" width="220"> | <img src="JuegoDePlataformas%20%285%29.png" width="220"> | <img src="JuegoDePlataformas%20%286%29.png" width="220"> |
 ---
+* **Video de gameplay:** [Ver / descargar video de Plataformas 2D (MP4)](Plataforms.mp4)
 
 ### Anexo
 * [Ver mapa y planeación inicial del portafolio (PDF)](Mapa_Portafolio_GerardoArreola.pdf)
