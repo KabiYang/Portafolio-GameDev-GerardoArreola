@@ -13,6 +13,7 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 * [4. El Tributo del Hambre (Game Design)](#4-el-tributo-del-hambre-game-design)
 * [5. Simulador de Dado 3D con Físicas (Unity / C#)](#5-simulador-de-dado-3d-con-físicas-unity--c)
 * [6. Sistemas de Lógica y Programación Orientada a Objetos en C# (Visual Studio)](#6-sistemas-de-lógica-y-programación-orientada-a-objetos-en-c-visual-studio)
+* [7. Videojuego de Plataformas 2D (Unity / C#)](#7-videojuego-de-plataformas-2d-unity--c)
 
 ---
 
@@ -29,6 +30,7 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
   * [GameManager.cs](GameManager.cs)
   * [MostrarPuntuación.cs](MostrarPuntuaci%C3%B3n.cs)
   * [TextoFlotante.cs](TextoFlotante.cs)
+    
 
 ### Capturas de gameplay (*Catcher Pato*)
 
@@ -39,6 +41,10 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 | Pantalla 4 | Pantalla 5 | Pantalla 6 |
 | :---: | :---: | :---: |
 | <img src="Catcher-Game%20%284%29.png" width="220"> | <img src="Catcher-Game%20%285%29.png" width="220"> | <img src="Catcher-Game%20%286%29.png" width="220"> |
+
+### Video de gameplay (Catcher Pato)
+
+https://github.com
 
 ---
 
