@@ -42,9 +42,7 @@ Estudiante de desarrollo y diseño de videojuegos, enfocado en programación en 
 | :---: | :---: | :---: |
 | <img src="Catcher-Game%20%284%29.png" width="220"> | <img src="Catcher-Game%20%285%29.png" width="220"> | <img src="Catcher-Game%20%286%29.png" width="220"> |
 
-### Video de gameplay (Catcher Pato)
-
-https://github.com
+* **Video de gameplay:** [Ver video de Catcher Pato (MP4)](Catcher.mp4)
 
 ---
 
